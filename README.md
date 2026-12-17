@@ -1,24 +1,35 @@
 # docker-study-lab
 
-Personal Ubuntu-based Docker image and hands-on lab tasks for practicing Docker basics and intermediate concepts.
+Personal Ubuntu-based Docker image with practice tasks for learning Docker basics and intermediate topics.
 
-## Pull & Run from Docker Hub
+Docker Hub: https://hub.docker.com/r/m7moud3bdelkawy/docker-study-lab
+
+## Run from Docker Hub
 
 ```bash
 docker run -it --name docker-lab m7moud3bdelkawy/docker-study-lab:latest
 ```
 
-Once inside the container, type `lab` anytime to view the task menu.
+Inside the container, type `lab` to see the available tasks.
 
-## Build Locally
+## Build and Run Locally
 
 ```bash
+git clone https://github.com/m7moud2/docker-study-lab.git
+cd docker-study-lab
 docker build -t docker-study-lab .
 docker run -it --name docker-lab docker-study-lab
 ```
 
-## Project Structure
+## Files
 
-- `Dockerfile` — Ubuntu base image with CLI, networking, and Python tools
-- `lab-cli.sh` — Helper script installed as `/usr/local/bin/lab`
-- `lab/` — Hands-on practice modules (`00-quickstart-defaults` through `06-nginx-web-server`)
+- `Dockerfile`: Builds the Ubuntu image, installs CLI/network/Python tools, and sets `/lab` as the working directory.
+- `lab-cli.sh`: Prints the task menu when running `lab`.
+- `lab/`: Practice tasks organized by topic:
+  - `00-quickstart-defaults`: Basic daily commands (`ps`, `images`, `run`, `stop`, `rm`, `prune`)
+  - `01-basics`: Running containers, `exec`, `logs`, and environment variables
+  - `02-volumes-persistence`: Named volumes and bind mounts
+  - `03-networking-ports`: Port mapping and container networking with a Python HTTP server (`server.py`)
+  - `04-dockerfile-intermediate`: Fixing common mistakes in `broken.Dockerfile`
+  - `05-compose-intermediate`: Multi-container example using `docker-compose.yml`
+  - `06-nginx-web-server`: Running Nginx, checking logs, and mounting custom HTML
