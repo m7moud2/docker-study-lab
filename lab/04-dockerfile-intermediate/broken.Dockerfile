@@ -1,4 +1,4 @@
-# Intentional mistakes for learning - can you spot and fix all 4?
+# Fix the mistakes in this Dockerfile
 FROM ubuntu:latest
 
 COPY . /app
