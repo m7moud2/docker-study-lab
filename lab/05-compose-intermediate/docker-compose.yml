@@ -1,0 +1,11 @@
+services:
+  web:
+    image: docker-study-lab:v1
+    command: python3 /lab/03-networking-ports/server.py
+    ports:
+      - "8080:8000"
+    depends_on:
+      - cache
+
+  cache:
+    image: redis:alpine
