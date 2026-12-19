@@ -1,7 +1,7 @@
 FROM ubuntu:latest
 
 ENV DEBIAN_FRONTEND=noninteractive \
-    LAB_VERSION="1.1" \
+    LAB_VERSION="1.2" \
     LANG=C.UTF-8
 
 # Install essential CLI, networking, and Python tools for learning

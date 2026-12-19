@@ -31,5 +31,8 @@ docker run -it --name docker-lab docker-study-lab
   - `02-volumes-persistence`: Named volumes and bind mounts
   - `03-networking-ports`: Port mapping and container networking with a Python HTTP server (`server.py`)
   - `04-dockerfile-intermediate`: Fixing common mistakes in `broken.Dockerfile`
-  - `05-compose-intermediate`: Multi-container example using `docker-compose.yml`
+  - `05-compose-intermediate`: Multi-container setup with Docker Compose
   - `06-nginx-web-server`: Running Nginx, checking logs, and mounting custom HTML
+  - `07-multistage-optimization`: Multi-stage Dockerfile and image size optimization
+  - `08-healthcheck-and-limits`: Healthchecks, CPU/memory limits, and restart policies
+  - `09-nginx-reverse-proxy`: Nginx reverse proxy routing to the Python API container
